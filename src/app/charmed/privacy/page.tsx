@@ -21,7 +21,7 @@ export default function CharmedPrivacyPage() {
         Charmed Privacy Policy
       </h1>
       <p className="mt-2 text-sm text-stone-500">
-        Last updated: November 8, 2026
+        Last updated: December 6, 2026
       </p>
 
       <p className={para}>
@@ -137,6 +137,23 @@ export default function CharmedPrivacyPage() {
         to a name, email, or social login unless you choose to sign in to such an
         account in the future.
       </p>
+      <p className={para}>
+        <span className={strong}>Your age range, where the law requires it.</span>{" "}
+        Some U.S. state laws require apps to check a user&rsquo;s age through the
+        App Store. Where Apple tells the App that such a law applies to you, the
+        App asks Apple for your age range. The App uses it on your device only to
+        apply those laws: to stop users under 13 and, where required, to ask a
+        parent to approve significant updates. We do{" "}
+        <span className={strong}>not</span> store your age range, send it to our
+        servers or to analytics or advertising tools, or share it with anyone.
+      </p>
+      <p className={para}>
+        <span className={strong}>Apple download record, where the law requires it.</span>{" "}
+        For the same users, the App sends Apple&rsquo;s signed record of your
+        download to our server, and we store its identifier with your anonymous
+        account. We use it only to identify your account when Apple tells us
+        that a parent has withdrawn consent for the App.
+      </p>
 
       <h2 className={heading}>How We Use Your Information</h2>
       <ul className={list}>
@@ -155,7 +172,9 @@ export default function CharmedPrivacyPage() {
           To detect, prevent, and address fraud, abuse, or technical issues.
         </li>
         <li>
-          To comply with our legal, accounting, and tax-reporting obligations.
+          To comply with our legal, accounting, and tax-reporting obligations,
+          including U.S. state laws that require app age checks and parental
+          consent.
         </li>
       </ul>
 
@@ -300,10 +319,25 @@ export default function CharmedPrivacyPage() {
 
       <h2 className={heading}>Children&rsquo;s Privacy</h2>
       <p className={para}>
-        Charmed is not directed to children, and we do not knowingly collect
-        personal information from children under the age of 13. If you believe a
-        child has provided us with personal information, please contact us and we
-        will delete it.
+        Charmed is for people aged 13 and older and is rated 13+ on the App
+        Store. It is not directed to children, and we do not knowingly collect
+        personal information from children under the age of 13.
+      </p>
+      <p className={para}>
+        Where Apple&rsquo;s age check tells the App that a user is under 13, the
+        App shows a 13+ screen instead of the game, and we delete what we hold
+        about that user on our
+        servers: unpaid orders, design images, the Apple download record, and
+        the anonymous account. Records of paid orders are kept, as the
+        payer&rsquo;s record, to meet our legal, tax, and accounting
+        obligations, and in-app purchase records are kept with the link to the
+        account removed, so a purchase can&rsquo;t be redeemed twice. Progress
+        saved on the device itself stays there, so it comes back if the age was
+        recorded wrongly and is corrected.
+      </p>
+      <p className={para}>
+        If you believe a child has provided us with personal information, please
+        contact us and we will delete it.
       </p>
 
       <h2 className={heading}>International Data Transfers</h2>
